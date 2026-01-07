@@ -7,7 +7,7 @@ on:
       - 'swagger-config/marketing/**.*'
       - '.github/workflows/create-release-marketing.yml'
     branches:
-      - main
+      - ci
 
 env:
   PUBLISH_INTERNAL: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' }} # push to git repos?
